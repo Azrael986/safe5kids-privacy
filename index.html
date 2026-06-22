@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safe5Kids — Privacy Policy</title>
+<style>
+  :root {
+    --ink: #16242b;
+    --ink-soft: #44565e;
+    --bg: #f6f8f7;
+    --card: #ffffff;
+    --teal: #0e7c70;
+    --teal-soft: #e4f3f0;
+    --line: #dfe6e4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header.top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .badge {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--teal);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  .updated {
+    color: var(--ink-soft);
+    font-size: 14px;
+    margin: 0 0 36px;
+  }
+  .lang-toggle {
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 32px;
+  }
+  .lang-toggle button {
+    border: none;
+    background: var(--card);
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    color: var(--ink-soft);
+  }
+  .lang-toggle button.active {
+    background: var(--teal);
+    color: white;
+  }
+  section {
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 17px;
+    color: var(--teal);
+    margin: 0 0 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+  }
+  p { margin: 0 0 12px; color: var(--ink); }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .callout {
+    background: var(--teal-soft);
+    border-left: 3px solid var(--teal);
+    padding: 14px 16px;
+    border-radius: 6px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  .contact-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .contact-card div { font-size: 14.5px; margin-bottom: 4px; }
+  .contact-card strong { color: var(--ink); }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+  #mn { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="badge">S5</div>
+    <div>
+      <h1>Safe5Kids Privacy Policy</h1>
+    </div>
+  </header>
+  <p class="updated">Last updated: June 21, 2026</p>
+
+  <div class="lang-toggle">
+    <button id="btn-en" class="active" onclick="showLang('en')">English</button>
+    <button id="btn-mn" onclick="showLang('mn')">Монгол</button>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="en">
+
+    <p class="callout">Safe5Kids is a safety app built for children aged 10 and under. We designed it with a simple rule: a child's information is shared only with their registered parent or guardian, never with advertisers, and never sold.</p>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+      <p>To provide SOS calling, incident reporting, and location safety features, Safe5Kids collects:</p>
+      <ul>
+        <li><strong>Account information:</strong> the child's name, age, school, and a linked parent/guardian phone number.</li>
+        <li><strong>Location data:</strong> GPS coordinates, used to attach location to SOS alerts and incident reports so a parent can locate their child quickly.</li>
+        <li><strong>Authentication data:</strong> a one-time password (OTP) used to verify account access, and a unique device/account identifier.</li>
+        <li><strong>Incident report content:</strong> text descriptions (and photos, if attached) submitted when reporting an incident.</li>
+        <li><strong>Notification token:</strong> a device identifier used solely to deliver push notifications to the parent's device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. How We Use This Information</h2>
+      <ul>
+        <li>To connect an SOS alert or report to the correct parent/guardian.</li>
+        <li>To share the child's location during an SOS event or report.</li>
+        <li>To send push notifications to a parent when their child sends an SOS or submits a report.</li>
+        <li>To secure the account through OTP verification.</li>
+      </ul>
+      <p>We do not use this information for advertising, profiling, or any purpose unrelated to the app's safety features.</p>
+    </section>
+
+    <section>
+      <h2>3. Who Can See This Information</h2>
+      <p>A child's information is visible only to: the child's own account, their linked parent/guardian, and app administrators where necessary for safety review (for example, reviewing a report). Access is restricted through database security rules. We do not sell or share this information with advertisers or unrelated third parties.</p>
+    </section>
+
+    <section>
+      <h2>4. Children's Privacy</h2>
+      <p>Safe5Kids is intentionally built for use by children under parental involvement. We collect only the information needed for the app's core safety functions, listed above. We do not display advertising, do not allow public profiles, and do not enable open communication with strangers. Parents may contact us at any time to review, correct, or request deletion of their child's information using the contact details below.</p>
+    </section>
+
+    <section>
+      <h2>5. Data Storage and Security</h2>
+      <p>Data is stored using Firebase (Google Cloud) infrastructure, with access controlled by database security rules that restrict who can read or modify each record. Authentication is handled through Firebase Authentication with OTP verification.</p>
+    </section>
+
+    <section>
+      <h2>6. Data Retention and Deletion</h2>
+      <p>We retain account and report data only as long as needed to provide the app's features. Parents or guardians may request deletion of their child's account and associated data at any time by contacting us using the details below.</p>
+    </section>
+
+    <section>
+      <h2>7. Third-Party Services</h2>
+      <p>Safe5Kids uses Firebase (a Google service) for authentication, data storage, and push notifications. These services process data only as needed to operate the app's features, under Google's own data processing terms.</p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Policy</h2>
+      <p>If this policy changes, the updated version will be posted at this same address with a new "Last updated" date.</p>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <div class="contact-card">
+        <div><strong>Developer:</strong> Khashbaatar Baasanjamts</div>
+        <div><strong>App:</strong> Safe5Kids</div>
+        <div><strong>Email:</strong> baasanjamtskh@gmail.com</div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- MONGOLIAN -->
+  <div id="mn">
+
+    <p class="callout">Safe5Kids бол 10 болон түүнээс доош насны хүүхдэд зориулсан аюулгүй байдлын апп юм. Хүүхдийн мэдээллийг зөвхөн бүртгэлтэй эцэг эх/асран хамгаалагчтай хуваалцдаг бөгөөд сурталчилгааны зориулалтаар ашигладаггүй, гуравдагч этгээдэд худалддаггүй.</p>
+
+    <section>
+      <h2>1. Цуглуулдаг мэдээлэл</h2>
+      <p>SOS дуудлага, зөрчлийн мэдүүлэг, байршил хянах функцийг ажиллуулахын тулд Safe5Kids дараах мэдээллийг цуглуулна:</p>
+      <ul>
+        <li><strong>Бүртгэлийн мэдээлэл:</strong> хүүхдийн нэр, нас, сургууль, холбогдсон эцэг эхийн утасны дугаар.</li>
+        <li><strong>Байршлын мэдээлэл:</strong> GPS координат — SOS болон мэдүүлэгт хавсаргаж, эцэг эхэд хүүхдийг хурдан олоход тусална.</li>
+        <li><strong>Баталгаажуулалтын мэдээлэл:</strong> нэвтрэхийг баталгаажуулах OTP код, өвөрмөц төхөөрөмж/бүртгэлийн ID.</li>
+        <li><strong>Мэдүүлгийн агуулга:</strong> зөрчил мэдүүлэхдээ оруулсан текст (хавсаргасан зураг байвал тэр).</li>
+        <li><strong>Мэдэгдлийн token:</strong> эцэг эхийн төхөөрөмжид push мэдэгдэл хүргэхэд л ашиглагдана.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Мэдээллийг хэрхэн ашигладаг вэ</h2>
+      <ul>
+        <li>SOS дуудлага, мэдүүлгийг зөв эцэг эхтэй холбох.</li>
+        <li>SOS болон мэдүүлгийн үед хүүхдийн байршлыг хуваалцах.</li>
+        <li>Хүүхэд SOS дуудлага хийх эсвэл мэдүүлэг илгээх үед эцэг эхэд мэдэгдэл илгээх.</li>
+        <li>OTP баталгаажуулалтаар дансыг хамгаалах.</li>
+      </ul>
+      <p>Бид энэ мэдээллийг сурталчилгаа, профайл бүртгэх, эсвэл аюулгүй байдлын функцтэй холбоогүй зорилгоор ашигладаггүй.</p>
+    </section>
+
+    <section>
+      <h2>3. Хэн уг мэдээллийг харах боломжтой вэ</h2>
+      <p>Хүүхдийн мэдээлэл зөвхөн дараах хүмүүст харагдана: хүүхдийн өөрийн бүртгэл, холбогдсон эцэг эх/асран хамгаалагч, шаардлагатай үед мэдүүлэг хянах admin. Хандалт нь database-н security rules-ээр хязгаарлагдсан. Бид мэдээллийг гуравдагч этгээдэд худалддаггүй, хуваалцдаггүй.</p>
+    </section>
+
+    <section>
+      <h2>4. Хүүхдийн нууцлал</h2>
+      <p>Safe5Kids нь эцэг эхийн оролцоотойгоор хүүхдэд хэрэглэгдэхээр зориулагдсан. Зөвхөн дээр дурдсан үндсэн аюулгүй байдлын функцэд шаардлагатай мэдээллийг цуглуулдаг. Сурталчилгаа харуулдаггүй, нийтэд харагдах профайл байхгүй, танихгүй хүмүүстэй харилцах боломжгүй. Эцэг эх хүссэн үедээ доорх холбоо барих хаягаар хандаж хүүхдийнхээ мэдээллийг шалгах, засах, устгахыг хүсэх боломжтой.</p>
+    </section>
+
+    <section>
+      <h2>5. Хадгалалт, аюулгүй байдал</h2>
+      <p>Мэдээлэл Firebase (Google Cloud) дэд бүтэц дээр хадгалагддаг бөгөөд хандалтыг database security rules хязгаарладаг. Баталгаажуулалт Firebase Authentication болон OTP-ээр хийгддэг.</p>
+    </section>
+
+    <section>
+      <h2>6. Мэдээлэл хадгалах хугацаа, устгах</h2>
+      <p>Бид бүртгэл болон мэдүүлгийн мэдээллийг апп-н функцэд шаардлагатай хугацаанд л хадгална. Эцэг эх хүссэн үедээ доорх холбоо барих хаягаар хандаж хүүхдийнхээ бүртгэл, мэдээллийг устгуулах хүсэлт гаргах боломжтой.</p>
+    </section>
+
+    <section>
+      <h2>7. Гуравдагч талын үйлчилгээ</h2>
+      <p>Safe5Kids баталгаажуулалт, мэдээлэл хадгалалт, push мэдэгдэлд Firebase (Google-н үйлчилгээ) ашигладаг. Эдгээр үйлчилгээ зөвхөн апп-н функцэд шаардлагатай хэмжээгээр мэдээллийг боловсруулдаг.</p>
+    </section>
+
+    <section>
+      <h2>8. Энэхүү бодлогын өөрчлөлт</h2>
+      <p>Энэ бодлого өөрчлөгдвөл шинэчилсэн хувилбар яг энэ хаягт "Last updated" огноотойгоор байршина.</p>
+    </section>
+
+    <section>
+      <h2>Холбоо барих</h2>
+      <div class="contact-card">
+        <div><strong>Хөгжүүлэгч:</strong> Khashbaatar Baasanjamts</div>
+        <div><strong>Апп:</strong> Safe5Kids</div>
+        <div><strong>И-мэйл:</strong> baasanjamtskh@gmail.com</div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>Safe5Kids — diploma thesis project. This privacy policy is provided for Google Play submission purposes.</footer>
+
+</div>
+
+<script>
+function showLang(lang) {
+  document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+  document.getElementById('mn').style.display = lang === 'mn' ? 'block' : 'none';
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-mn').classList.toggle('active', lang === 'mn');
+}
+</script>
+
+</body>
+</html>
